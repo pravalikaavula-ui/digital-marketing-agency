@@ -1,0 +1,24 @@
+.themeToggle {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hover glow */
+.themeToggle:hover {
+  box-shadow: 0 0 10px rgba(255, 204, 0, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Dark mode glow */
+html[data-theme="dark"] .themeToggle:hover {
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.3);
+}

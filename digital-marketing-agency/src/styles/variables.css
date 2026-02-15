@@ -1,0 +1,16 @@
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+  --muted: #374151;
+  --card: #ffffff;
+  --border: #e5e7eb;
+}
+
+html[data-theme="dark"] {
+
+  --bg: #0b1220;
+  --text: #f9fafb;
+  --muted: #cbd5e1;
+  --card: #0f172a;
+  --border: #243244;
+}

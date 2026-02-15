@@ -1,0 +1,157 @@
+.aboutPage {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.aboutHero {
+  padding: 20px 0 10px;
+}
+
+.aboutHero h1 {
+  margin: 0 0 10px;
+  font-size: 40px;
+  color: var(--text);
+}
+
+.aboutHero p {
+  margin: 0;
+  font-size: 18px;
+  color: var(--muted);
+  line-height: 1.6;
+  max-width: 820px;
+}
+
+.stats {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.statCard {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 16px;
+  padding: 14px;
+  color: var(--text);
+}
+
+.statNumber {
+  font-size: 22px;
+  font-weight: 900;
+  margin: 0;
+  color: var(--text);
+}
+
+.statLabel {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.sectionTitle {
+  margin: 30px 0 12px;
+  font-size: 26px;
+  color: var(--text);
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.valueCard {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 16px;
+  padding: 16px;
+  color: var(--text);
+}
+
+.valueTop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.valueIcon {
+  font-size: 22px;
+}
+
+.valueCard h3 {
+  margin: 0;
+  color: var(--text);
+}
+
+.valueCard p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.teamCard {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 16px;
+  padding: 16px;
+  color: var(--text);
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.teamCard h3 {
+  margin: 10px 0 4px;
+  color: var(--text);
+}
+
+.role {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.teamCard p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .valuesGrid,
+  .teamGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .aboutHero h1 {
+    font-size: 32px;
+  }
+  .stats,
+  .valuesGrid,
+  .teamGrid {
+    grid-template-columns: 1fr;
+  }
+}

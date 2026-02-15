@@ -1,0 +1,159 @@
+.home {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* ---------- HERO ---------- */
+
+.hero {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  background: var(--card);
+  color: var(--text);
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-size: 42px;
+  color: var(--text);
+}
+
+.hero p {
+  margin: 0 0 18px;
+  font-size: 18px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.heroActions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ---------- HERO CARD ---------- */
+
+.heroCard {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 16px;
+  padding: 20px;
+  color: var(--text);
+}
+
+.heroCard h3 {
+  margin-top: 0;
+  color: var(--text);
+}
+
+.heroList {
+  padding-left: 18px;
+  margin: 10px 0 0;
+  color: var(--muted);
+}
+
+/* ---------- SERVICES ---------- */
+
+.sectionTitle {
+  margin: 20px 0 16px;
+  font-size: 26px;
+  color: var(--text);
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.serviceCard {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 16px;
+  padding: 16px;
+  transition: transform 0.2s ease;
+  color: var(--text);
+}
+
+.serviceCard:hover {
+  transform: translateY(-4px);
+}
+
+.serviceTop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.serviceIcon {
+  font-size: 22px;
+}
+
+.serviceCard h3 {
+  margin: 0;
+  color: var(--text);
+}
+
+.serviceCard p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ---------- BUTTONS ---------- */
+
+.btn {
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.btnPrimary {
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--bg);
+}
+
+.btnSecondary {
+  border-color: var(--border);
+  background: var(--card);
+  color: var(--text);
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .servicesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .servicesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}

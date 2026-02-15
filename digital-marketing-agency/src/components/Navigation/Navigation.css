@@ -1,0 +1,27 @@
+.navLinks {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.navLink {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 800;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  transition: 0.2s ease;
+}
+
+.navLink:hover {
+  color: var(--text);
+  background: var(--card);
+  border-color: var(--border);
+}
+
+.navLink.active {
+  color: var(--text);
+  background: var(--card);
+  border-color: var(--border);
+}
